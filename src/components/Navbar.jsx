@@ -11,15 +11,16 @@ const navItems = [
 export default function Navbar() {
     return (
         <nav className="bg-gray-800 text-white">
-            <div className="max-w-7xl mx-auto px-6">
-                <ul className="flex gap-6 h-12 items-center">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <ul className="flex flex-wrap gap-2 sm:gap-6 py-2 items-center">
                     {navItems.map((item) => (
                         <li key={item.path}>
                             <NavLink
                                 to={item.path}
                                 end
                                 className={({ isActive }) =>
-                                    `px-3 py-2 rounded text-sm font-medium ${isActive
+                                    `px-3 py-2 rounded text-sm font-medium transition
+                                    ${isActive
                                         ? "bg-yellow-400 text-black"
                                         : "hover:bg-gray-700"
                                     }`

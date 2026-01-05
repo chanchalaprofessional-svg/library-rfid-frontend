@@ -34,7 +34,7 @@ export default function BooksRegistration() {
 
             {/* Page Title */}
             <div className="bg-white border-b">
-                <div className="max-w-7xl mx-auto px-6 py-6">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
                     <h1 className="text-3xl font-semibold text-gray-900">
                         Books Registration
                     </h1>
@@ -43,14 +43,13 @@ export default function BooksRegistration() {
 
             {/* Form Section */}
             <div className="bg-gray-100 min-h-screen">
-                <div className="max-w-7xl mx-auto px-6 py-10">
-                    <div className="bg-white p-10 shadow rounded">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+                    <div className="bg-white p-6 sm:p-10 shadow rounded">
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
 
                             {/* LEFT COLUMN */}
                             <div className="space-y-6">
-
                                 <Row
                                     label="Book RFID No"
                                     required
@@ -114,7 +113,7 @@ export default function BooksRegistration() {
                         </div>
 
                         {/* Buttons */}
-                        <div className="mt-10 flex gap-4">
+                        <div className="mt-10 flex flex-col sm:flex-row gap-4">
                             <button className="bg-green-600 hover:bg-green-700 text-white px-8 py-2 rounded">
                                 Register
                             </button>
@@ -133,7 +132,7 @@ export default function BooksRegistration() {
     );
 }
 
-/* ===== Reusable Row (Label + Input like ASPX UI) ===== */
+/* ===== Responsive Row ===== */
 function Row({
     label,
     required,
@@ -144,8 +143,8 @@ function Row({
     type = "text",
 }) {
     return (
-        <div className="flex items-center gap-6">
-            <label className="w-48 font-medium text-gray-800">
+        <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-6">
+            <label className="md:w-48 font-medium text-gray-800">
                 {label}
                 {required && <span className="text-red-500 ml-1">*</span>}
             </label>

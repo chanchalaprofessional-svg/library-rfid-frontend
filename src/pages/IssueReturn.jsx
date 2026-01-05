@@ -9,7 +9,7 @@ export default function IssueReturn() {
 
             {/* Page Title */}
             <div className="bg-white border-b">
-                <div className="max-w-7xl mx-auto px-6 py-6">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
                     <h1 className="text-3xl font-semibold text-gray-900 text-center">
                         Issue/Return Book
                     </h1>
@@ -18,7 +18,7 @@ export default function IssueReturn() {
 
             {/* Main Content */}
             <div className="bg-gray-100 min-h-screen">
-                <div className="max-w-6xl mx-auto px-6 py-10">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
 
                     {/* Reader Section */}
                     <div className="mb-6">
@@ -26,7 +26,7 @@ export default function IssueReturn() {
                             UHF Reader To Read Book :
                         </h2>
 
-                        <div className="flex gap-4 mb-4">
+                        <div className="flex flex-wrap gap-3 mb-4">
                             <button className="bg-blue-600 text-white px-4 py-2 rounded">
                                 Connect
                             </button>
@@ -48,8 +48,8 @@ export default function IssueReturn() {
                     <div className="bg-white border rounded shadow p-6 max-w-4xl mx-auto">
 
                         {/* User RFID Row */}
-                        <div className="flex items-center gap-6 mb-6">
-                            <label className="w-40 font-semibold text-blue-500">
+                        <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-6 mb-6">
+                            <label className="md:w-40 font-semibold text-blue-500">
                                 User RFID :
                             </label>
                             <input
@@ -68,7 +68,7 @@ export default function IssueReturn() {
                         </div>
 
                         {/* Action Buttons */}
-                        <div className="flex gap-6 mt-6">
+                        <div className="flex flex-col sm:flex-row gap-4 mt-6">
                             <button className="bg-green-600 text-white px-6 py-2 rounded">
                                 Issue Book
                             </button>
@@ -87,8 +87,10 @@ export default function IssueReturn() {
 /* Reusable display row */
 function Detail({ label }) {
     return (
-        <div className="flex gap-6">
-            <span className="w-40 font-semibold text-gray-800">{label}</span>
+        <div className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+            <span className="sm:w-40 font-semibold text-gray-800">
+                {label}
+            </span>
             <span className="text-gray-600"> </span>
         </div>
     );
